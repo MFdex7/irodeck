@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.tcgdex.net; img-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>IroDeck: tu colección de cartas</title>
+<meta name="description" content="Marca las cartas que tienes y mira cuáles te faltan">
+<meta name="theme-color" content="#131022">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-192.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><a href="#/" class="marca"><img src="icono.svg" alt="" width="34" height="34">IroDeck</a></header>
+<main id="vista" tabindex="-1"></main>
+<nav aria-label="Principal"><a href="#/">Mi colección</a><a href="#/buscar">Buscar</a><a href="#/ajustes">Copia y ajustes</a></nav>
+<div id="aviso" role="status" hidden></div>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
